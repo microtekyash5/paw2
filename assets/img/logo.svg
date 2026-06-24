@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 50">
+  <path d="M15,25 Q20,15 30,25 T45,25" fill="none" stroke="#2E8B57" stroke-width="4"/>
+  <circle cx="15" cy="15" r="4" fill="#B8860B"/>
+  <circle cx="25" cy="10" r="5" fill="#B8860B"/>
+  <circle cx="35" cy="15" r="4" fill="#B8860B"/>
+  <text x="55" y="32" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2E8B57">Pawsitive Strides</text>
+</svg>
